@@ -1,1 +1,0 @@
-# Weather-and-Historical-Accident-Data-Analysis-for-Real-Time-Driver-Alert-Generation
